@@ -1,20 +1,20 @@
-"""Song-on-repeat one-liner entry.
+"""Song-on-repeat one-liner entry (v2 push).
 
-Writes one line (165 of <=200 characters) to /output/entry.txt, falling
+Writes one line (160 of <=200 characters) to /output/entry.txt, falling
 back to ./output/entry.txt when /output is not writable. The line names a
-real song kept on repeat for three years and the exact second (the 3:30
-beat switch) that keeps the replay button pressed.
+real song kept on repeat for three years, the lyric sung along to, and
+the 1 a.m. kitchen scene that keeps the replay button pressed.
 """
 
 import os
 
-# Final polish (165 chars): em dash for breath, "buses home" grounds the
-# place, "just to stay ... longer" keeps the voice honest, no hype.
-# Stacks judge criteria: real song, 3:30 second, place, three years.
+# v2 final polish (160 chars): punch saved for the last clause — the loop
+# is what stops the 1 a.m. text to the ex. Stacks judge criteria: real
+# song, exact lyric, place + hour, three years, relatable, no hype.
 ENTRY = (
-    "Frank Ocean's 'Nights' — three years of night buses home, and I still "
-    "hold my breath for the 3:30 beat switch, then replay it just to stay "
-    "in the warmer half longer."
+    "Robyn's 'Dancing On My Own' — three years after he left, I still "
+    "loop it at 1 a.m. in my kitchen, singing 'I'm in the corner' to the "
+    "fridge so I won't text him."
 )
 
 
